@@ -21,9 +21,15 @@ This project showcases a wireless headphone with product details, pricing, a NEW
 
 ## 📸 Project Preview
 
+### Desktop Preview
 
+![Desktop Preview](./assets/Screenshot%202026-12-11%20130312.png)
 
-\<!-- Example: ![Project Preview]\(./assets/preview\.png) -->
+### Another Preview
+
+![Project Preview](./assets/Screenshot%202026-12-11%20130415.png)
+
+## 📂 Project Structure
 
 ## 📂 Project Structure
 
